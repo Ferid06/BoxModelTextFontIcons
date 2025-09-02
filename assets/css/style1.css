@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+}
+.div1 {
+    background-color: rgb(240, 117, 72);
+height: 200px;
+text-align: center ;
+padding-top: 60px;
+font-size: 100px;
+}
+.div2 {
+        background-color: rgb(238, 201, 34);
+        display: flex;
+}
+.p1, .p2 {
+    width: 650px;
+}
+
+.leader {
+    display: flex; 
+    justify-content: space-between;
+    margin-left: 15px; margin-top: 25px;
+    
+}
+
+.divs {
+    background-color: rgb(25, 110, 223);
+width: 300px; height: 200px;
+color: white;
+border: 5px solid black;
+box-sizing: border-box;
+padding: 15px;
+}
